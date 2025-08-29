@@ -1,0 +1,38 @@
+# Mobile Automation Framework Dependencies
+# Core testing framework
+pytest==7.4.3
+pytest-html==4.1.1
+pytest-xdist==3.3.1
+
+# Appium and WebDriver
+Appium-Python-Client==3.1.1
+selenium==4.15.2
+
+# Page Object Model and utilities
+pom-python==0.1.0
+webdriver-manager==4.0.1
+
+# Configuration and data handling
+PyYAML==6.0.1
+jsonschema==4.20.0
+
+# Reporting and logging
+allure-pytest==2.13.2
+pytest-json-report==1.5.0
+
+# Image processing for screenshots
+Pillow==10.1.0
+
+# HTTP client for API validation
+requests==2.31.0
+responses==0.24.1
+
+# Utilities
+python-dotenv==1.0.0
+click==8.1.7
+colorama==0.4.6
+
+# Development dependencies
+black==23.11.0
+flake8==6.1.0
+pylint==3.0.2

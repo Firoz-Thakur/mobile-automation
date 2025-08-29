@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Android Test Suite" verbose="1">
+    
+    <!-- Android Test Groups -->
+    <groups>
+        <run>
+            <include name="android"/>
+            <include name="smoke"/>
+            <include name="regression"/>
+        </run>
+    </groups>
+    
+    <!-- Android Test Parameters -->
+    <parameter name="platform" value="android"/>
+    <parameter name="device" value="emulator"/>
+    <parameter name="appium_host" value="127.0.0.1"/>
+    <parameter name="appium_port" value="4723"/>
+    <parameter name="android_platform_version" value="11.0"/>
+    <parameter name="android_device_name" value="Android Emulator"/>
+    <parameter name="android_automation_name" value="UiAutomator2"/>
+    
+    <!-- Android Test Classes -->
+    <test name="Android Login Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.LoginTest"/>
+        </classes>
+    </test>
+    
+    <test name="Android Product Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.ProductTest"/>
+        </classes>
+    </test>
+    
+    <test name="Android Cart Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.CartTest"/>
+        </classes>
+    </test>
+    
+    <test name="Android Checkout Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.CheckoutTest"/>
+        </classes>
+    </test>
+    
+    <test name="Android Logout Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.LogoutTest"/>
+        </classes>
+    </test>
+    
+    <test name="Android Integration Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.IntegrationTest"/>
+        </classes>
+    </test>
+    
+</suite>

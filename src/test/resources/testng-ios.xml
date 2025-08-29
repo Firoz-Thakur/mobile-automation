@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="iOS Test Suite" verbose="1">
+    
+    <!-- iOS Test Groups -->
+    <groups>
+        <run>
+            <include name="ios"/>
+            <include name="smoke"/>
+            <include name="regression"/>
+        </run>
+    </groups>
+    
+    <!-- iOS Test Parameters -->
+    <parameter name="platform" value="ios"/>
+    <parameter name="device" value="simulator"/>
+    <parameter name="appium_host" value="127.0.0.1"/>
+    <parameter name="appium_port" value="4723"/>
+    <parameter name="ios_platform_version" value="15.0"/>
+    <parameter name="ios_device_name" value="iPhone 13"/>
+    <parameter name="ios_automation_name" value="XCUITest"/>
+    
+    <!-- iOS Test Classes -->
+    <test name="iOS Login Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.LoginTest"/>
+        </classes>
+    </test>
+    
+    <test name="iOS Product Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.ProductTest"/>
+        </classes>
+    </test>
+    
+    <test name="iOS Cart Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.CartTest"/>
+        </classes>
+    </test>
+    
+    <test name="iOS Checkout Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.CheckoutTest"/>
+        </classes>
+    </test>
+    
+    <test name="iOS Logout Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.LogoutTest"/>
+        </classes>
+    </test>
+    
+    <test name="iOS Integration Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.IntegrationTest"/>
+        </classes>
+    </test>
+    
+</suite>

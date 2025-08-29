@@ -1,0 +1,120 @@
+{
+  "users": {
+    "standard_user": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "description": "Standard user with full access"
+    },
+    "locked_out_user": {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "description": "User account that is locked out"
+    },
+    "problem_user": {
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "description": "User with problematic behavior"
+    },
+    "performance_glitch_user": {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "description": "User experiencing performance issues"
+    },
+    "invalid_user": {
+      "username": "invalid_user",
+      "password": "wrong_password",
+      "description": "Invalid credentials for negative testing"
+    }
+  },
+  "test_data": {
+    "checkout": {
+      "valid_user": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "postalCode": "12345"
+      },
+      "empty_fields": {
+        "firstName": "",
+        "lastName": "",
+        "postalCode": ""
+      },
+      "special_characters": {
+        "firstName": "Test@User",
+        "lastName": "Special#Name",
+        "postalCode": "ABC-123"
+      }
+    },
+    "products": {
+      "first_product_index": 0,
+      "last_product_index": 5,
+      "expected_product_count": 6
+    },
+    "cart": {
+      "single_item": 1,
+      "multiple_items": 3,
+      "max_items": 6
+    }
+  },
+  "test_scenarios": {
+    "login": {
+      "valid_login": "Test valid user login",
+      "invalid_login": "Test invalid credentials",
+      "locked_user": "Test locked out user",
+      "empty_fields": "Test login with empty fields"
+    },
+    "products": {
+      "view_catalog": "Test product catalog display",
+      "sort_products": "Test product sorting functionality",
+      "product_details": "Test product detail view",
+      "add_to_cart": "Test adding products to cart"
+    },
+    "cart": {
+      "add_items": "Test adding items to cart",
+      "remove_items": "Test removing items from cart",
+      "cart_validation": "Test cart count and contents",
+      "empty_cart": "Test empty cart scenarios"
+    },
+    "checkout": {
+      "valid_checkout": "Test successful checkout flow",
+      "empty_form": "Test checkout with empty form",
+      "invalid_data": "Test checkout with invalid data"
+    },
+    "logout": {
+      "successful_logout": "Test successful logout flow",
+      "return_to_login": "Test return to login screen after logout"
+    }
+  },
+  "expected_messages": {
+    "login": {
+      "locked_user": "Epic sadface: Sorry, this user has been locked out.",
+      "invalid_credentials": "Epic sadface: Username and password do not match any user in this service.",
+      "empty_fields": "Epic sadface: Username is required"
+    },
+    "checkout": {
+      "empty_first_name": "Error: First Name is required",
+      "empty_last_name": "Error: Last Name is required",
+      "empty_postal_code": "Error: Postal Code is required"
+    },
+    "success": {
+      "checkout_complete": "Thank you for your order!"
+    }
+  },
+  "timeouts": {
+    "implicit_wait": 10,
+    "explicit_wait": 20,
+    "page_load": 30,
+    "element_visibility": 10,
+    "element_clickable": 10
+  },
+  "platforms": {
+    "android": {
+      "app_package": "com.swaglabsmobileapp",
+      "app_activity": "com.swaglabsmobileapp.MainActivity",
+      "automation_name": "UiAutomator2"
+    },
+    "ios": {
+      "bundle_id": "com.swaglabsmobileapp",
+      "automation_name": "XCUITest"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "appium": {
+    "server": {
+      "host": "127.0.0.1",
+      "port": 4723,
+      "path": "/wd/hub"
+    },
+    "timeouts": {
+      "implicit": 10,
+      "explicit": 20,
+      "page_load": 30
+    }
+  },
+  "platforms": {
+    "android": {
+      "capabilities": {
+        "platformName": "Android",
+        "platformVersion": "11.0",
+        "deviceName": "Android Emulator",
+        "automationName": "UiAutomator2",
+        "app": "./apps/sauce-demo.apk",
+        "appPackage": "com.swaglabsmobileapp",
+        "appActivity": "com.swaglabsmobileapp.MainActivity",
+        "noReset": false,
+        "fullReset": true,
+        "autoGrantPermissions": true,
+        "newCommandTimeout": 60
+      },
+      "emulator": {
+        "name": "Pixel_4_API_30",
+        "avd": "Pixel_4_API_30"
+      }
+    },
+    "ios": {
+      "capabilities": {
+        "platformName": "iOS",
+        "platformVersion": "15.0",
+        "deviceName": "iPhone 13",
+        "automationName": "XCUITest",
+        "app": "./apps/sauce-demo.ipa",
+        "bundleId": "com.swaglabsmobileapp",
+        "noReset": false,
+        "fullReset": true,
+        "autoAcceptAlerts": true,
+        "newCommandTimeout": 60
+      },
+      "simulator": {
+        "name": "iPhone 13",
+        "os": "15.0"
+      }
+    }
+  },
+  "test_data": {
+    "valid_credentials": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "invalid_credentials": {
+      "username": "invalid_user",
+      "password": "wrong_password"
+    },
+    "locked_user": {
+      "username": "locked_out_user",
+      "password": "secret_sauce"
+    },
+    "problem_user": {
+      "username": "problem_user",
+      "password": "secret_sauce"
+    },
+    "performance_user": {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce"
+    }
+  },
+  "reporting": {
+    "output_dir": "./reports",
+    "screenshots_dir": "./screenshots",
+    "video_dir": "./videos",
+    "html_report": true,
+    "json_report": true,
+    "allure_report": true
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": "./logs/automation.log"
+  }
+}

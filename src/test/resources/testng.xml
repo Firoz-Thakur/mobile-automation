@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Mobile Automation Test Suite" verbose="1">
+    
+    <!-- Test Groups -->
+    <groups>
+        <run>
+            <include name="smoke"/>
+            <include name="regression"/>
+            <include name="login"/>
+            <include name="products"/>
+            <include name="cart"/>
+            <include name="checkout"/>
+            <include name="logout"/>
+            <include name="negative"/>
+        </run>
+    </groups>
+    
+    <!-- Test Parameters -->
+    <parameter name="platform" value="android"/>
+    <parameter name="device" value="emulator"/>
+    <parameter name="appium_host" value="127.0.0.1"/>
+    <parameter name="appium_port" value="4723"/>
+    
+    <!-- Test Classes -->
+    <test name="Login Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.LoginTest"/>
+        </classes>
+    </test>
+    
+    <test name="Product Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.ProductTest"/>
+        </classes>
+    </test>
+    
+    <test name="Cart Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.CartTest"/>
+        </classes>
+    </test>
+    
+    <test name="Checkout Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.CheckoutTest"/>
+        </classes>
+    </test>
+    
+    <test name="Logout Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.LogoutTest"/>
+        </classes>
+    </test>
+    
+    <test name="Integration Tests" group-by-instances="false">
+        <classes>
+            <class name="com.mobileautomation.test.IntegrationTest"/>
+        </classes>
+    </test>
+    
+    <!-- Suite Configuration -->
+    <suite-files>
+        <suite-file path="testng-android.xml"/>
+        <suite-file path="testng-ios.xml"/>
+    </suite-files>
+    
+</suite>
